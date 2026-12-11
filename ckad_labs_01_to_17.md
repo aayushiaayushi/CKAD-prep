@@ -1,0 +1,1 @@
+pbpaste > ckad_labs_01_to_17.md
